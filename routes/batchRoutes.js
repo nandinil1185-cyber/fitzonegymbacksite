@@ -7,7 +7,7 @@ const {
     getBatches,
     updateBatch,
     deleteBatch
-} = require('../controllers/batchController');
+} = require('../controllers/batchcontroller');
 
 router.post('/', addBatch);
 
