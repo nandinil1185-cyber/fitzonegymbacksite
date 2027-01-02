@@ -8,7 +8,7 @@ const app = express();
 
 // Middleware
 app.use(cors({
-    origin: ['http://localhost:4200', 'https://fitzonegymfrontsite.vercel.app']
+    origin: true
 }));
 
 app.use(express.json());
